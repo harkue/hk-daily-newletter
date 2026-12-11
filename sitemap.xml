@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+    <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+    <url>
+        <loc>https://harkue.github.io/hk-daily-newletter/posts/2026-12-11-hk-br-fee-150.html</loc>
+        <lastmod>2026-12-11</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
     <url>
         <loc>https://harkue.github.io/hk-daily-newletter/posts/2026-12-10-hk-holding-layer.html</loc>
         <lastmod>2026-12-10</lastmod>
